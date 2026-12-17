@@ -1,0 +1,20 @@
+G7 MANAGER - CHAY TRONG 30 GIAY
+================================
+Windows:
+ 1) Giai nen ca thu muc nay ra o dia (vi du D:\G7-Manager-v1.0). Khong chay trong file .zip.
+ 2) Vao thu muc windows\  ->  nhap dup CHAY-TREN-WINDOWS.bat
+ 3) Trinh duyet tu mo http://localhost:8080
+ 4) Dang nhap: giamdoc / 123456   (roi doi mat khau trong "Nguoi dung & phan quyen")
+ Neu Windows hien "Windows protected your PC": bam More info -> Run anyway.
+
+Linux:
+ cd linux && chmod +x g7-server chay-tren-linux.sh && ./chay-tren-linux.sh
+
+May khac / dien thoai trong LAN:
+ Mo dung dia chi "May khac (LAN): http://192.168.x.x:8080" ma app in ra khi khoi dong.
+ Windows hoi tuong lua -> Allow access (Private).
+
+Du lieu: file g7.db nam canh file chay. Sao luu = copy file nay (hoac vao Cai dat -> Sao luu du lieu).
+Bat dau dung that: Cai dat -> Xoa du lieu demo.
+
+Chi tiet day du: README-VI.md
